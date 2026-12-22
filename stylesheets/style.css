@@ -57,7 +57,7 @@ main {
     justify-self: end;
 }
 #instructions {
-    color: var(--main-color);
+    color: var(--instructions-color);
     text-align: center;
     align-self: center;
     grid-area: instructions;
@@ -94,7 +94,7 @@ td {
     -webkit-transition: background-color 0.3s ease-out;
     -moz-transition: background-color 0.3s ease-out;
     -o-transition: background-color 0.3s ease-out;
-    transition: background-color 0.3s ease-outne;
+    transition: background-color 0.3s ease-out;
     user-select: none;
 }
 

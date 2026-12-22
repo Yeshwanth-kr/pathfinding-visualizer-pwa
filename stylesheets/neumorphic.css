@@ -4,6 +4,7 @@
     --main-color-light: #f39b53;
     --main-color-shadow: #d16a15;
     --accent-color: #fd8421;
+    --instructions-color: #c2410c;
 
 
     --hole-neutral: #aeaecb;
@@ -14,7 +15,7 @@
     --l-neutral: #dedeed;
     --l-light: #f1f1f7;
     --l-shadow: #aaa4c4;
-    --l-object: #8f8fb5;
+    --l-object: #4a4a6a;
 
     /*--Dark Theme--*/
 /* 
@@ -22,6 +23,7 @@
     --main-color-light: #a8f7d6;
     --main-color-shadow: #5cb891;
     --accent-color: #79e3b6;
+    --instructions-color: #79e3b6;
     
     --hole-neutral: #aeaecb;
 	--hole-light: #cbcbdb;

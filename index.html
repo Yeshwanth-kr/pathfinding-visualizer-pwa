@@ -91,8 +91,7 @@
                     <span>Goal</span>
                 </div>
                 <div class="select">
-                    <select name="select" id="select">
-                        <option value="breadthFirstSearch">
+                    <select name="select" id="select" aria-label="Pathfinding algorithm">                        <option value="breadthFirstSearch">
                             Breadth First Search
                         </option>
                         <option value="depthFirstSearch">
@@ -113,7 +112,7 @@
                 <div id="speed" class="slider-container">
                     <div class="label-text">Speed</div>
                     <div class="neu-input-container">
-                        <input type="range" id="speed-slider" max="250" />
+                        <input type="range" id="speed-slider" max="250" aria-label="Animation speed" />
                     </div>
                 </div>
                 <div id="size" class="slider-container">
@@ -126,6 +125,7 @@
                             min="10"
                             max="50"
                             value="30"
+                            aria-label="Grid size"
                         />
                     </div>
                 </div>
