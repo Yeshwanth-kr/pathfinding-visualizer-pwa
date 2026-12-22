@@ -1,0 +1,14 @@
+# Pathfinding Visualizer PWA
+
+> Interactive Progressive Web App for visualizing pathfinding algorithms on a customizable grid.
+
+## Key Links
+- [Live App](https://visualize.yeshwanth.net/)
+- [Source Code](https://github.com/Yeshwanth-kr/pathfinding-visualizer-pwa)
+- [Author Portfolio](https://yeshwanth.net/)
+- [ARD Manifest](https://visualize.yeshwanth.net/.well-known/ard.json)
+
+## Features
+- Interactive grid for walls, start/end nodes, and pathfinding visualization
+- Installable Progressive Web App (PWA) with offline-ready architecture
+- Client-side execution with Vite bundling

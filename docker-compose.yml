@@ -1,0 +1,7 @@
+services:
+  pathfinding-visualizer:
+    build: .
+    container_name: pathfinding-visualizer
+    ports:
+      - "8080:80"
+    restart: unless-stopped
