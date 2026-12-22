@@ -61,7 +61,7 @@ main {
     text-align: center;
     align-self: center;
     grid-area: instructions;
-    font-weight: 100;
+    font-weight: 500;
 }
 #heuristic {
     grid-area: heuristic;
